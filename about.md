@@ -20,5 +20,6 @@ of Illinois Chicago.
 
 ### Contact
 
+[shalingdao@gmail.com](mailto:shalingdao@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/lingdao-sha-ph-d-90200640/) ·
 [GitHub](https://github.com/LingdaoSha)

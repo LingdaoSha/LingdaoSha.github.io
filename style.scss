@@ -538,11 +538,17 @@ p:last-child {
 
 .contact h2 {
   max-width: 720px;
-  margin-bottom: 0;
+  margin-bottom: 8px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 38px;
   font-weight: 600;
   line-height: 1.2;
+}
+
+.contact-affiliation {
+  margin-bottom: 0;
+  color: #cbd5d3;
+  font-size: 17px;
 }
 
 .contact-links {
