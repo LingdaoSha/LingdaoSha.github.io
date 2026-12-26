@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lingdao Sha, PhD | Senior Applied Scientist at Amazon</title>
-<meta name="description" content="Lingdao Sha studies behavioral sequence modeling, LLM post-training and multimodal learning at Amazon. Selected research includes TEFM and computational pathology.">
+<meta name="description" content="Lingdao Sha studies behavioral sequence modeling, LLM post-training and multimodal learning at Amazon.">
 <link rel="canonical" href="https://lingdaosha.github.io/">
 <meta property="og:title" content="Lingdao Sha · Applied AI Research">
 <meta property="og:type" content="profile">
@@ -34,12 +34,8 @@ img{width:100%;height:auto;display:block;border-radius:50%}
 #about p{font-size:clamp(18px,1.6vw,21px);line-height:1.53;max-width:600px}
 .links{margin-top:22px;font-weight:600;gap:10px 20px}
 .links a:after,article a:after{content:" ↗";font-size:.85em;color:#007564}
-#research{background:#e4f0ea;padding:32px 36px;border-radius:16px;display:grid;grid-template-columns:1fr 205px;gap:36px;align-items:center;margin-bottom:44px}
-#research h2{font-size:clamp(28px,3vw,37px);margin:10px 0 14px;line-height:1.14}
-#research p{font-size:16px}#research small{margin-top:12px}
-figure{margin:0;padding-left:24px;border-left:1px solid #b5cec5}
-figure strong{display:block;font:44px Georgia;color:#005d50;margin-top:12px}
-section:not(#research,#about){padding:38px 0;border-top:1px solid #cdd6d2}
+#research p+p{margin-top:12px}
+section:not(#about){padding:38px 0;border-top:1px solid #cdd6d2}
 .grid{display:grid;grid-template-columns:25% 1fr;gap:6%}
 p{color:#344c50}h3+p,.job p{margin-top:10px}.job+.job{margin-top:28px}
 .job h3{font-size:27px;margin:4px 0}.job b{font-weight:600;font-size:16px}
@@ -54,10 +50,8 @@ body{padding:0 6%;font-size:16px}header{gap:12px;padding:16px 0}nav{gap:15px;fon
 #about>div{display:contents}#about img{grid-area:1/2/3/3}#about p,#about .links{grid-column:1/-1}
 h1{font-size:clamp(36px,9vw,56px)}.label{font-size:10px}
 #about p{margin-top:9px;font-size:17px}.links{gap:8px 14px}#about .links{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:25px}
-#research,.grid{display:block}#research{padding:23px;margin-bottom:30px}
-figure{border:0;border-top:1px solid #b5cec5;margin-top:20px;padding:14px 0 0}
-figure strong{display:inline;font-size:25px}figure small{margin-top:4px!important}
-section:not(#research,#about){padding:26px 0}h2{font-size:31px}.grid>h2{margin-bottom:19px}
+.grid{display:block}
+section:not(#about){padding:26px 0}h2{font-size:31px}.grid>h2{margin-bottom:19px}
 .line{gap:6px}footer{gap:8px}}
 </style>
 </head>
@@ -72,15 +66,10 @@ section:not(#research,#about){padding:26px 0}h2{font-size:31px}.grid>h2{margin-b
 <p>I study how AI systems learn from sequences of human behavior. At Amazon, I lead work on behavioral sequence models and language model post-training for risk assessment.</p>
 <div class="links"><a href="mailto:shalingdao@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=jyNTXzsAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.linkedin.com/in/lingdao-sha-ph-d-90200640/">LinkedIn</a><a href="https://github.com/LingdaoSha">GitHub</a></div>
 </div><img src="images/lingdao-photo.JPG" alt="Lingdao Sha" width="400" height="400"></section>
-<section id="research"><div>
-<div class="label">Featured research &nbsp; / &nbsp; arXiv preprint · 2026</div>
-<h2>TEFM: Token-Efficient Faithful Modeling for Structured Data</h2>
-<p>How much of a record can a language model discard and still explain its prediction? We compress structured observations into short codes and train the model to identify which input features support its decision.</p>
-<small>Zhichao Hou, <b>Lingdao Sha</b>, Xueyu Mao, Yang Liu, Peijie Qiu, Rui Song</small>
-<div class="links"><a href="https://arxiv.org/abs/2609.09552">Read on arXiv</a><a href="https://arxiv.org/pdf/2609.09552">Paper PDF</a></div></div>
-<figure><figcaption class="label">Input tokens retained</figcaption>
-<strong>~1%</strong><small>Clinical datasets</small>
-<strong>~2%</strong><small>Security datasets</small></figure>
+<section id="research" class="grid"><h2>Research interests</h2>
+<div><p><b>Behavioral modeling.</b> How can a model distinguish a meaningful change in behavior from a short-lived fluctuation in a long sequence of events?</p>
+<p><b>LLM post-training.</b> I study how feedback shapes the evidence language models use to support their decisions.</p>
+<p><b>Multimodal learning.</b> I’m interested in how images, text and structured records can complement one another when any single source is incomplete.</p></div>
 </section>
 <section class="grid" id="experience"><h2>Experience</h2><div>
 <div class="job"><small>Feb 2022 – Present</small><h3>Amazon</h3><b>Senior Applied Scientist</b>
@@ -90,8 +79,7 @@ section:not(#research,#about){padding:26px 0}h2{font-size:31px}.grid>h2{margin-b
 <p>I developed computer vision models for digital pathology. My work combined tissue images with molecular data to study biomarkers and immune infiltration.</p></div>
 <div class="job"><small>Education</small><h3>University of Illinois Chicago</h3><b>PhD in Electrical and Computer Engineering</b></div>
 </div></section>
-<section id="work"><div class="line"><h2>Selected publications</h2><a href="https://scholar.google.com/citations?user=jyNTXzsAAAAJ&amp;hl=en">Full list on Google Scholar ↗</a></div>
-<article><small>arXiv preprint · 2026</small><a href="https://arxiv.org/abs/2609.09552">TEFM: Token-Efficient Faithful Modeling for Structured Data</a></article>
+<section id="work"><div class="line"><h2>Selected peer-reviewed publications</h2><a href="https://scholar.google.com/citations?user=jyNTXzsAAAAJ&amp;hl=en">Full list on Google Scholar ↗</a></div>
 <article><small>Journal of Pathology Informatics · 2019</small><a href="https://doi.org/10.4103/jpi.jpi_24_19">Multi-Field-of-View Deep Learning Model Predicts Nonsmall Cell Lung Cancer Programmed Death-Ligand 1 Status from Whole-Slide Hematoxylin and Eosin Images</a></article>
 <article><small>Pacific Symposium on Biocomputing · 2019</small><a href="https://doi.org/10.1142/9789813279827_0026">Integrating RNA Expression and Visual Features for Immune Infiltrate Prediction</a></article>
 <article><small>IEEE Transactions on Circuits and Systems for Video Technology · 2019</small><a href="https://doi.org/10.1109/TCSVT.2019.2913411">Graph Laplacian Regularization with Sparse Coding for Image Restoration and Representation</a></article>
@@ -102,6 +90,9 @@ section:not(#research,#about){padding:26px 0}h2{font-size:31px}.grid>h2{margin-b
 <article><small>International Conference on Natural Computation · 2010</small><a href="https://doi.org/10.1109/ICNC.2010.5584744">Creating Appropriate Challenge Level Game Opponent by the Use of Dynamic Difficulty Adjustment</a></article>
 <article><small>International Conference on Information Sciences and Interaction Sciences · 2010</small><a href="https://doi.org/10.1109/ICICIS.2010.5534761">Dynamic Difficulty Adjustment of Game AI for Video Game Dead-End</a></article>
 </details></section>
+<section id="preprints"><h2>Preprints</h2>
+<article><small>arXiv preprint · 2026</small><a href="https://arxiv.org/abs/2609.09552">TEFM: Token-Efficient Faithful Modeling for Structured Data</a></article>
+</section>
 <section id="patents"><h2>Selected patents</h2>
 <article><small>US Patent 11,348,661 · 2022</small><a href="https://patents.google.com/patent/US11348661B2/en">Predicting Total Nucleic Acid Yield and Dissection Boundaries for Histology Slides</a></article>
 <article><small>US Patent 10,957,041 · 2021</small><a href="https://patents.google.com/patent/US10957041B2/en">Determining Biomarkers from Histopathology Slide Images</a></article>
